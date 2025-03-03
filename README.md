@@ -25,6 +25,3 @@ I'm always open to discussing new projects, collaborations, or opportunities. Fe
 If you find my work interesting, consider following me on GitHub to stay updated with my latest projects and contributions.
 
 ## Thank you for visiting my GitHub profile!
-
-
-![Oregand's gitlab stats](https://gitlab-readme-stats.vercel.app/api?username=hannkoppen&show_icons=true)
