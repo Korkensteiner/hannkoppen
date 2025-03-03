@@ -27,4 +27,4 @@ If you find my work interesting, consider following me on GitHub to stay updated
 ## Thank you for visiting my GitHub profile!
 
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=korkensteiner)](https://github.com/anuraghazra/github-readme-stats)
+![Oregand's gitlab stats](https://gitlab-readme-stats.vercel.app/api?username=hannkoppen&show_icons=true)
